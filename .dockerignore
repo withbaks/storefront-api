@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+.git
+.env
+.env.*
+!.env.example
+*.md
+docs
+test
+*.log
+.DS_Store
+.tmp
+.nyc_output

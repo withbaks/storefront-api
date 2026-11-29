@@ -1,0 +1,123 @@
+# Local development stack only.
+# Published host ports (Postgres/Redis/MinIO) and weak default passwords are NOT for production.
+# For shared hosts: bind 127.0.0.1, set strong secrets, enable Redis AUTH, keep MinIO private + signed GETs.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ecommerce
+      POSTGRES_PASSWORD: ecommerce
+      POSTGRES_DB: ecommerce
+    ports:
+      - '127.0.0.1:5432:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U ecommerce -d ecommerce']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    # Local Redis AUTH — use REDIS_URL=redis://:devredispass@localhost:6379 in .env
+    command: ['redis-server', '--appendonly', 'yes', '--requirepass', 'devredispass']
+    ports:
+      - '127.0.0.1:6379:6379'
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ['CMD', 'redis-cli', '-a', 'devredispass', 'ping']
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Official MinIO images were removed from Docker Hub and Quay anonymous pulls.
+  # Chainguard publishes a maintained S3-compatible MinIO image that still pulls freely.
+  minio:
+    image: cgr.dev/chainguard/minio:latest
+    # Named volumes are root-owned; Chainguard's default UID (65532) cannot write them.
+    user: '0:0'
+    command: ['server', '/data', '--console-address', ':9001']
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports:
+      - '127.0.0.1:9000:9000'
+      - '127.0.0.1:9001:9001'
+    volumes:
+      - minio_data:/data
+
+  # Chainguard mc is distroless (no shell), so use AWS CLI to create the public bucket.
+  minio-init:
+    image: amazon/aws-cli:2.17.61
+    depends_on:
+      - minio
+    environment:
+      AWS_ACCESS_KEY_ID: minioadmin
+      AWS_SECRET_ACCESS_KEY: minioadmin
+      AWS_DEFAULT_REGION: us-east-1
+    entrypoint: >
+      /bin/sh -c "
+      for i in 1 2 3 4 5 6 7 8 9 10; do
+        aws --endpoint-url http://minio:9000 s3 ls >/dev/null 2>&1 && break;
+        sleep 2;
+      done;
+      aws --endpoint-url http://minio:9000 s3 mb s3://ecommerce 2>/dev/null || true;
+      # Local-dev convenience only. Production: private bucket + signed GET URLs.
+      aws --endpoint-url http://minio:9000 s3api put-bucket-policy --bucket ecommerce --policy '{\"Version\":\"2012-10-17\",\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":\"*\",\"Action\":[\"s3:GetObject\"],\"Resource\":[\"arn:aws:s3:::ecommerce/*\"]}]}' || true;
+      exit 0;
+      "
+
+  migrate:
+    build: .
+    command: ['npx', 'prisma', 'migrate', 'deploy']
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: postgresql://ecommerce:ecommerce@postgres:5432/ecommerce?schema=public
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: 'no'
+
+  api:
+    build: .
+    command: ['node', 'dist/main.js']
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: postgresql://ecommerce:ecommerce@postgres:5432/ecommerce?schema=public&connection_limit=10
+      REDIS_URL: redis://:devredispass@redis:6379
+      S3_ENDPOINT: http://minio:9000
+      S3_PUBLIC_URL: http://localhost:9000/ecommerce
+      SWAGGER_ENABLED: 'false'
+    ports:
+      - '3000:3000'
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+      minio:
+        condition: service_started
+
+  worker:
+    build: .
+    command: ['node', 'dist/worker.js']
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: postgresql://ecommerce:ecommerce@postgres:5432/ecommerce?schema=public&connection_limit=5
+      REDIS_URL: redis://:devredispass@redis:6379
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  redis_data:
+  minio_data:

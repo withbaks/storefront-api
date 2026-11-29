@@ -1,0 +1,1305 @@
+{
+  "categories": [
+    {
+      "name": "Swim Suites",
+      "slug": "swim-suites",
+      "description": "Swimwear and poolside essentials"
+    },
+    {
+      "name": "Beach Sets",
+      "slug": "beach-sets",
+      "description": "Coordinated beach and resort sets"
+    },
+    {
+      "name": "Pants",
+      "slug": "pants",
+      "description": "Trousers, wide-legs, and tailored pants"
+    },
+    {
+      "name": "Jackets",
+      "slug": "jackets",
+      "description": "Blazers, capes, and outer layers"
+    },
+    {
+      "name": "Skirts",
+      "slug": "skirts",
+      "description": "Mini, midi, and maxi skirts"
+    },
+    {
+      "name": "Tops",
+      "slug": "tops",
+      "description": "Bodysuits, blouses, and everyday tops"
+    },
+    {
+      "name": "Bags",
+      "slug": "bags",
+      "description": "Handbags and evening bags"
+    },
+    {
+      "name": "Jewelry",
+      "slug": "jewelry",
+      "description": "Earrings, necklaces, and statement pieces"
+    },
+    {
+      "name": "Dresses",
+      "slug": "dresses",
+      "description": "Mini, midi, and maxi dresses"
+    },
+    {
+      "name": "Sets",
+      "slug": "sets",
+      "description": "Matching two-piece and co-ord sets"
+    }
+  ],
+  "collections": [
+    {
+      "title": "New Arrivals",
+      "slug": "new-arrivals",
+      "description": "The latest drops from the atelier"
+    },
+    {
+      "title": "Best Sellers",
+      "slug": "best-sellers",
+      "description": "Customer favorites and closet staples"
+    },
+    {
+      "title": "Siren Collection",
+      "slug": "siren-collection",
+      "description": "House of Nitka siren silhouettes"
+    },
+    {
+      "title": "Durga Collection",
+      "slug": "durga-collection",
+      "description": "Bold statement pieces from the Durga edit"
+    },
+    {
+      "title": "Beach & Resortwear",
+      "slug": "beach-resortwear",
+      "description": "Sun-ready looks inspired by Chic Le Frique"
+    },
+    {
+      "title": "Luxe Feathers",
+      "slug": "luxe-feathers",
+      "description": "Feathered evening drama"
+    },
+    {
+      "title": "Summer Sale",
+      "slug": "summer-sale",
+      "description": "Seasonal markdowns and warm-weather finds"
+    },
+    {
+      "title": "Maxi Gowns",
+      "slug": "maxi-gowns",
+      "description": "Floor-length gowns for night and occasion"
+    },
+    {
+      "title": "Mini Dresses",
+      "slug": "mini-dresses",
+      "description": "Short hemlines with high impact"
+    },
+    {
+      "title": "The U Edit",
+      "slug": "the-u-edit",
+      "description": "Romantic beach-to-party pieces inspired by The U"
+    }
+  ],
+  "products": [
+    {
+      "name": "SORRENTO ONE PIECE - BLACK",
+      "slug": "sorrento-one-piece-black",
+      "description": "Expertly designed, the Sorrento one piece in black is a sleek and stylish swimsuit. The asymmetrical neckline with resin detail adds a unique touch, while the high cut leg elongates your legs. Made with a stretchy lining and a blend of 82% nylon and 18% elastane, this one-piece p",
+      "categorySlug": "swim-suites",
+      "price": 289,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/products/Untitled-1_38__0000_IMG_85872-932127.jpg?v=1710222895",
+      "vendor": "Runaway The Label"
+    },
+    {
+      "name": "TAHITI BOTTOM - BLACK POLKA",
+      "slug": "tahiti-bottom-black-polka",
+      "description": "Product: Bikini Bottom Material: 82% Nylon &amp; 18% Elastane Color: Black Polka Model Wears Size: XS Aftercare: Refer to garments washing label Size Chart:",
+      "categorySlug": "swim-suites",
+      "price": 229,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_60__0013_Facetune_14-05-2025-22-39-25.jpg?v=1747248497",
+      "vendor": "Runaway The Label"
+    },
+    {
+      "name": "RYMONA BANDEAU BIKINI TOP - RUST",
+      "slug": "rymona-bandeau-bikini-top-rust",
+      "description": "Product: Top Fabrication: Main: 80% nylon, 20% elastane. Lining: 95% polyester, 5% elastane. Exclusive of trims. Color/Print: Rust Model Wears Size: XS Aftercare: Please Refer to the washcare label Details: - Bandeau bikini style - Rust colourway - Gathered bust detail - Abstract",
+      "categorySlug": "swim-suites",
+      "price": 319,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/rymona-bandeau-bikini-top-rust-01.jpg?v=1778574636",
+      "vendor": "BARDOT"
+    },
+    {
+      "name": "BLAKELY TIE BOTTOMS - RUST",
+      "slug": "blakely-tie-bottoms-rust",
+      "description": "Product: Bottom Fabrication: Main: 80% nylon, 20% elastane. Lining: 95% polyester, 5% elastane. Exclusive of trims. Color/Print: Rust Model Wears Size: XS Aftercare: Please Refer to the washcare label Details: - Cheeky-cut silhouette - Rust colourway - Adjustable side ties - Bead",
+      "categorySlug": "swim-suites",
+      "price": 299,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/blakely-tie-bottoms-rust-01.jpg?v=1778574620",
+      "vendor": "BARDOT"
+    },
+    {
+      "name": "LARA HALTER ONE PIECE - BLACK SPOT",
+      "slug": "lara-halter-one-piece-black-spot",
+      "description": "Product: One Piece Swim Fabrication: Main: 80% nylon, 20% elastane. Lining: 80% nylon, 20% elastane. Exclusive of trims. Color/Print: Black Spot Model Wears Size: XS Aftercare: Please Refer to the washcare label Details: - Black spot print - Halter one-piece design - Gold U-ring ",
+      "categorySlug": "swim-suites",
+      "price": 339.5,
+      "compareAtPrice": 419,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/lara-halter-one-piece-black-spot-01.jpg?v=1778573913",
+      "vendor": "BARDOT"
+    },
+    {
+      "name": "TAHITI TOP - COCO",
+      "slug": "tahiti-top-coco",
+      "description": "Product: Bikini Top Material: 82% Nylon &amp; 18% Elastane Color: Coco Model Wears Size: XS Aftercare: Refer to garments washing label Size Chart:",
+      "categorySlug": "swim-suites",
+      "price": 249,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_60__0005_Facetune_14-05-2025-23-24-14_7097a47b-9289-4d81-96f6-5ff2fb57a45e.jpg?v=1747251177",
+      "vendor": "Runaway The Label"
+    },
+    {
+      "name": "NATINA TOP - PINK ROMANCE",
+      "slug": "natina-top-pink-romance",
+      "description": "The Natina top comes with an underwire cup bra and adjustable straps. The bikini top can be tied up in the back, making it easy to adjust the fit. The Natina top and bottom have been designed to accentuate your natural curves and highlight your physical features. Toss the pair in",
+      "categorySlug": "swim-suites",
+      "price": 195,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/products/Untitled-1_16__0001_Facetune_02-02-2023-00-24-25-104011.jpg?v=1710222799",
+      "vendor": "Runaway The Label"
+    },
+    {
+      "name": "MILANI BIKINI TOP - ICE BLUE",
+      "slug": "milani-bikini-top-ice-blue",
+      "description": "Product: Bikini Top Material: 82% Nylon &amp; 18% Elastane Color: Ice Blue Model Wears Size: XS Aftercare: Refer to garments washing label Size Chart:",
+      "categorySlug": "swim-suites",
+      "price": 229,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_47__0004_IMG_1249_ce14d949-3b4a-4e1d-b50b-632e1093555f.jpg?v=1720897746",
+      "vendor": "Runaway The Label"
+    },
+    {
+      "name": "GOLD PLATED BEACH NECKLACE",
+      "slug": "gold-plated-beach-necklace",
+      "description": "Product: Necklace Material : 18K Gold Plated Stainless Steel, Shell Care: Kindly check the aftercare instructions Note: Water resistant and tarnish proof but taking extra care will extend its shine",
+      "categorySlug": "beach-sets",
+      "price": 185,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Accessories-10_51324fd3-58b1-417e-83ce-2f42a3e4d4c9.jpg?v=1758094473",
+      "vendor": "LINAS"
+    },
+    {
+      "name": "Lila Mesh Cover-Up Set",
+      "slug": "lila-mesh-cover-up-set",
+      "description": "Airy mesh cover-up set for sun-drenched days.",
+      "categorySlug": "beach-sets",
+      "price": 720,
+      "compareAtPrice": null,
+      "imageUrl": null,
+      "vendor": "The U"
+    },
+    {
+      "name": "Sofia Beach-to-Party Set",
+      "slug": "sofia-beach-to-party-set",
+      "description": "Two-piece set designed for day-to-night transitions.",
+      "categorySlug": "beach-sets",
+      "price": 980,
+      "compareAtPrice": null,
+      "imageUrl": null,
+      "vendor": "The U"
+    },
+    {
+      "name": "Nadia Crochet Beach Tote",
+      "slug": "nadia-crochet-beach-tote",
+      "description": "Hand-feel crochet tote for market mornings.",
+      "categorySlug": "beach-sets",
+      "price": 340,
+      "compareAtPrice": null,
+      "imageUrl": null,
+      "vendor": "The U"
+    },
+    {
+      "name": "MARLOWE PU WIDE LEG PANTS - BLACK",
+      "slug": "marlowe-pu-wide-leg-pants-black",
+      "description": "The Marlowe Pants bring a modern edge to classic tailoring. Crafted from black PU with a subtle leather look sheen, they feature a high waist and wide leg silhouette, finished with panelled seams and deep hems. Style with a fitted bodice and pointed heels for an elevated evening ",
+      "categorySlug": "pants",
+      "price": 519,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/marlowe-pu-wide-leg-pants-black-01.jpg?v=1792582382",
+      "vendor": "BARDOT"
+    },
+    {
+      "name": "JULIETTE PANTS - CHOCOLATE/BLACK",
+      "slug": "juliette-pants-chocolate-black",
+      "description": "The Juliette Lace Pants combine a fluid chocolate satin finish with delicate black floral lace at the hems. The relaxed, wide-leg silhouette drapes beautifully, pairing effortlessly with the matching Juliette Lace Top for an elegant evening look. Wide-leg silhouette Full-length c",
+      "categorySlug": "pants",
+      "price": 449,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/juliette-lace-detail-camisole-chocolate-black-02.jpg?v=1791812928",
+      "vendor": "AUSCHALINK"
+    },
+    {
+      "name": "ORSA PANTS - SKY BLUE",
+      "slug": "orsa-pants-sky-blue",
+      "description": "Effortless wide leg pants crafted in a lightweight textured fabric, designed with a soft elasticated waistband for all day comfort. The relaxed silhouette drapes beautifully, making it the perfect pairing to the ORSA Shirt or styled separately for an easy, elevated summer look. P",
+      "categorySlug": "pants",
+      "price": 299,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/orsa-pants-sky-blue-01.jpg?v=1778575016",
+      "vendor": "CHIC LE FRIQUE"
+    },
+    {
+      "name": "SUZIE LINEN PANTS - GREY",
+      "slug": "suzie-linen-pants-grey",
+      "description": "Effortlessly refined, the Suzie Linen Pants are crafted from breathable linen in a versatile soft grey hue. Designed with a relaxed wide-leg silhouette and natural textured finish, they offer an elevated take on warm weather tailoring. Pair with the matching Suzie Linen Top for a",
+      "categorySlug": "pants",
+      "price": 399,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/suzie-linen-pants-grey-01.jpg?v=1790689422",
+      "vendor": "NTS"
+    },
+    {
+      "name": "SUZIE PANTS - BEIGE JACQUARD",
+      "slug": "suzie-pants-beige-jacquard",
+      "description": "The Suzie Pants bring an effortless elegance to warm weather dressing, crafted in a lustrous beige jacquard with a subtle tonal pattern. Designed with a relaxed wide leg silhouette and fluid drape, they pair perfectly with the matching Suzie Top for a polished coordinated look. H",
+      "categorySlug": "pants",
+      "price": 349,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/suzie-pants-beige-jacquard-01.jpg?v=1789389118",
+      "vendor": "NTS"
+    },
+    {
+      "name": "SUZIE PANTS - GREEN JACQUARD",
+      "slug": "suzie-pants-green-jacquard",
+      "description": "The Suzie Pants Green Jacquard offer an elegant balance of fluid movement and refined tailoring. Crafted from lustrous tonal floral jacquard in a rich green hue, they feature a flattering high-rise waist with soft front pleats that create a beautifully draped, wide-leg silhouette",
+      "categorySlug": "pants",
+      "price": 349,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_57__0000_IMG_3220.jpg?v=1788766188",
+      "vendor": "NTS"
+    },
+    {
+      "name": "CARLA SATIN PANTS - BLACK",
+      "slug": "carla-satin-pants-black",
+      "description": "Effortless and refined, the Carla Satin Pants are crafted from a viscose rayon blend. Designed with a relaxed wide leg silhouette and an adjustable drawstring waist, they offer an easy, comfortable fit while maintaining an elevated feel. Pair them with the Carla Satin Top and Car",
+      "categorySlug": "pants",
+      "price": 349,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_57__0004_IMG_38813.jpg?v=1789461769",
+      "vendor": "NTS"
+    },
+    {
+      "name": "NIA VEGAN LEATHER PANTS - BLACK",
+      "slug": "nia-vegan-leather-pants-black",
+      "description": "Product: Pants Fabrication: Faux leather: Main coating: 100% polyurethane. Main base: 55% polyester, 45% cotton. Exclusive of trims. Color: Black Model Wears Size: XS Aftercare: Please refer to the washcare label. Details: - Mid-rise fit - Waistband with belt loops - Fly and snap",
+      "categorySlug": "pants",
+      "price": 499,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/nia-vegan-leather-pant-black-01.jpg?v=1787733020",
+      "vendor": "BARDOT"
+    },
+    {
+      "name": "AMARA TROUSERS - NAVY",
+      "slug": "amara-trousers-navy",
+      "description": "The Amara Trousers are a refined take on classic tailoring, designed with an elongated flared silhouette for an effortlessly polished finish. Sitting high on the waist, they contour through the hips and upper leg before falling into a dramatic wide flare. Clean front seam detaili",
+      "categorySlug": "pants",
+      "price": 499,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/amara-trousers-navy-01.jpg?v=1787306100",
+      "vendor": "NTS"
+    },
+    {
+      "name": "KRIS LACE PANTS - BLACK",
+      "slug": "kris-lace-pants-black",
+      "description": "Designed to make a statement, the Kris Lace Pants are crafted from intricate floral stretch lace that skims the figure before falling into a dramatic flared silhouette. Sitting high on the waist, they elongate the legs while offering a sophisticated balance of elegance and allure",
+      "categorySlug": "pants",
+      "price": 499,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/kris-lace-trousers-black-01.jpg?v=1786088309",
+      "vendor": "AUSCHALINK"
+    },
+    {
+      "name": "LYRA DENIM CAPE - CREAM",
+      "slug": "lyra-denim-cape-cream",
+      "description": "Sculptural and refined, the Lyra Denim Cape features a high neckline and a structured, cropped silhouette. An open back with fabric-covered buttons adds a considered finish. Pair with the matching Lyra Denim Skirt for a modern, coordinated look. High stand collar Structured cape ",
+      "categorySlug": "jackets",
+      "price": 419,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/lyra-denim-cape-cream-001.jpg?v=1792505062",
+      "vendor": "NTS"
+    },
+    {
+      "name": "LYRA DENIM CAPE - CHOCOLATE",
+      "slug": "lyra-denim-cape-chocolate",
+      "description": "A statement in structured denim, the Lyra Cape features a high neckline and a boxy, cropped silhouette in rich chocolate. Defined shoulders and an open back with covered buttons bring a modern finish. Pair with the matching Lyra Denim Mini Skirt for a coordinated look. High neckl",
+      "categorySlug": "jackets",
+      "price": 419,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/lyra-denim-cape-chocolate-01.jpg?v=1792582313",
+      "vendor": "NTS"
+    },
+    {
+      "name": "LYRA DENIM CAPE - DARK BLUE",
+      "slug": "lyra-denim-cape-dark-blue",
+      "description": "A statement silhouette with a minimalist finish, the Lyra Denim Cape features a high neckline and structured shoulders. Crafted in dark blue denim, its cropped cut is complemented by an open back with fabric covered buttons. Style with the matching Lyra Denim Skirt for a coordina",
+      "categorySlug": "jackets",
+      "price": 419,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/lyra-denim-cape-dark-blue-01.jpg?v=1791986708",
+      "vendor": "NTS"
+    },
+    {
+      "name": "LYRA DENIM CAPE - BLUE",
+      "slug": "lyra-denim-cape-blue",
+      "description": "The Lyra Denim Cape Top brings a sculptural touch to everyday dressing with its structured shoulders and cropped silhouette. A high neckline and flowing cape sleeves create a statement shape, perfectly paired with the matching Lyra Mini Skirt. High neckline Structured shoulders E",
+      "categorySlug": "jackets",
+      "price": 419,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/lyra-cape-denim-01.jpg?v=1791813029",
+      "vendor": "NTS"
+    },
+    {
+      "name": "KARINA BLAZER - OFF WHITE",
+      "slug": "karina-blazer-off-white",
+      "description": "A refined take on classic tailoring, the Karina Blazer is designed with a beautifully sculpted, feminine silhouette. Crafted from a breathable Lyocell and linen blend, it features a sharply defined waist, structured shoulders and an elongated cut for an effortlessly polished fini",
+      "categorySlug": "jackets",
+      "price": 699,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/karina-blazer-off-white-01.jpg?v=1790850128",
+      "vendor": "AUSCHALINK"
+    },
+    {
+      "name": "SOFIA CAPE TOP - BLACK",
+      "slug": "sofia-cape-top-black",
+      "description": "The Sofia Cape Top is a statement layering piece crafted from sheer black mesh, designed to bring fluid movement and understated drama to any look. Cut with a cropped front and an elongated cape silhouette, the lightweight fabric falls effortlessly from the shoulders and trails b",
+      "categorySlug": "jackets",
+      "price": 419,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/sofia-cape-top-black-01.jpg?v=1792398919",
+      "vendor": "AUSCHALINK"
+    },
+    {
+      "name": "EMMARTA CAPE TOP - WHITE",
+      "slug": "emmarta-cape-top-white",
+      "description": "The Emmarta Cape is an ethereal layering piece crafted from lightweight, sheer chiffon for an elegant, fluid drape. Designed with a softly cropped front and dramatic floor length back and sides, it creates effortless movement while adding a refined finish to any look. Pair it wit",
+      "categorySlug": "jackets",
+      "price": 349,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/53FDF89C-C8ED-41A4-A72E-06AE030CDDBA.jpg?v=1789312009",
+      "vendor": "NTS"
+    },
+    {
+      "name": "JACKIE CROPPED BLAZER - LATTE",
+      "slug": "jackie-cropped-blazer-latte",
+      "description": "Tailored with a contemporary cropped silhouette, the Jackie Cropped Blazer in Latte is a refined wardrobe staple that effortlessly bridges polished tailoring and everyday sophistication. Designed with a clean round neckline and a softly structured fit, it features fabric covered ",
+      "categorySlug": "jackets",
+      "price": 449,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_57__0001_IMG_1401.jpg?v=1786887487",
+      "vendor": "NTS"
+    },
+    {
+      "name": "RHEBA VEGAN CROC LEATHER SKIRT - DEEP PLUM",
+      "slug": "rheba-vegan-croc-leather-skirt-deep-plum",
+      "description": "The Rheba Skirt brings rich texture to a sleek pencil silhouette. Crafted from croc embossed vegan leather in deep plum, it features a defined high waist and a front slit for ease of movement. Pair with sculptural tops or fine knits for a polished day-to-evening look. - High-rise",
+      "categorySlug": "skirts",
+      "price": 499,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/rheba-vegan-croc-leather-skirt-deep-plum-01.jpg?v=1792582288",
+      "vendor": "BARDOT"
+    },
+    {
+      "name": "LYRA DENIM SKIRT - CREAM",
+      "slug": "lyra-denim-skirt-cream",
+      "description": "Clean lines meet structured denim in the Lyra Skirt. Designed with a high waist and a subtle A-line silhouette, this cream mini pairs effortlessly with the matching Lyra Denim Cape for a modern, coordinated look. High-waisted design Mini length Subtle A-line silhouette Clean fron",
+      "categorySlug": "skirts",
+      "price": 369,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/lyra-denim-skirt-cream-001.jpg?v=1792504983",
+      "vendor": "NTS"
+    },
+    {
+      "name": "LYRA DENIM SKIRT - CHOCOLATE",
+      "slug": "lyra-denim-skirt-chocolate",
+      "description": "The Lyra Denim Skirt brings a refined edge to everyday dressing with its clean lines and rich chocolate hue. A fitted waist flows into a subtle A-line mini silhouette, pairing effortlessly with the matching Lyra Denim Cape. High-rise waist Subtle A-line silhouette Mini length Cle",
+      "categorySlug": "skirts",
+      "price": 369,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/lyra-denim-skirt-chocolate-01.jpg?v=1792582181",
+      "vendor": "NTS"
+    },
+    {
+      "name": "LYRA DENIM SKIRT - DARK BLUE",
+      "slug": "lyra-denim-skirt-dark-blue",
+      "description": "Clean lines and a structured silhouette define the Lyra Denim Skirt. Crafted in dark blue denim, this high waisted mini gently flares through the hem for a flattering fit. Pair it with the matching Lyra Cape Top for a coordinated look. High waisted design Subtle A-line silhouette",
+      "categorySlug": "skirts",
+      "price": 369,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/lyra-denim-skirt-dark-blue-01.jpg?v=1791986740",
+      "vendor": "NTS"
+    },
+    {
+      "name": "LYRA DENIM MINI SKIRT - BLUE",
+      "slug": "lyra-denim-mini-skirt-blue",
+      "description": "A refined take on denim, the Lyra Mini Skirt features a clean, fitted silhouette and a flattering high waist. Pair it with the matching Lyra cape top for a modern, coordinated look. High-waisted design Fitted mini silhouette Clean front with subtle shaping seams Straight hem Blue",
+      "categorySlug": "skirts",
+      "price": 369,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/lyra-denim-mini-skirt-blue-01.jpg?v=1791813051",
+      "vendor": "NTS"
+    },
+    {
+      "name": "FLORENTINA MAXI SKIRT - BLACK",
+      "slug": "florentina-maxi-skirt-black",
+      "description": "Embrace a touch of allure with the Florentina Skirt. This piece redefines sophistication with its fitted waist and seductive side cutout, accentuating the natural curves. Its sleek black fabric flows effortlessly to a modest length, ensuring a balance of elegance and playful char",
+      "categorySlug": "skirts",
+      "price": 499,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_52__0002_IMG_9517.jpg?v=1727879664",
+      "vendor": "SALUX"
+    },
+    {
+      "name": "HELENIA PLEATED LINEN SKORT - ORCHID WHITE",
+      "slug": "helenia-pleated-linen-skort-orchid-white",
+      "description": "Product: Skort Fabrication: Main: 100% linen. Lining: 100% cotton. Exclusive of trims. Color: Orchid White Model Wears Size: XS Aftercare: Please refer to garments washcare labe",
+      "categorySlug": "skirts",
+      "price": 649,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/helenia-pleated-linen-skort-orchid-white-01.jpg?v=1778583839",
+      "vendor": "BARDOT"
+    },
+    {
+      "name": "ELISAN LACE SATIN MIDI SKIRT - PETAL PINK",
+      "slug": "elisan-lace-satin-midi-skirt-petal-pink",
+      "description": "Product: Midi Skirt Fabrication: Main: 96% polyamide, 4% elastane. Lining: 100% polyester. Lace: 100% polyester. Exclusive of trims. Color: Petal Pink Model Wears Size: XS Aftercare: Please refer to the washcare label. - Midi length - Mid-rise fit - Bias-cut satin - Wide internal",
+      "categorySlug": "skirts",
+      "price": 699,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_66__0006_IMG_5454.jpg?v=1770800177",
+      "vendor": "BARDOT"
+    },
+    {
+      "name": "ADRIANA ORGANZA SKIRT - BLACK",
+      "slug": "adriana-organza-skirt-black",
+      "description": "A striking sheer organza maxi skirt designed with a sculpted mini length lining for a modern play on transparency. The lightweight organza overlay falls fluidly to the ankle, creating an elongated silhouette, while the clean high waist keeps the look refined and feminine. High wa",
+      "categorySlug": "skirts",
+      "price": 419,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_57__0000_IMG_52302.jpg?v=1790756249",
+      "vendor": "NTS"
+    },
+    {
+      "name": "LOULA SATIN LACE SKIRT - OFF WHITE",
+      "slug": "loula-satin-lace-skirt-off-white",
+      "description": "The Loula Satin Lace Skirt brings a romantic edge to a sleek satin silhouette. Designed with an asymmetric wrap-effect front, it is framed with intricate lace detailing that creates a softly scalloped, feminine finish. A statement tie detail at the side completes the look, pairin",
+      "categorySlug": "skirts",
+      "price": 389,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/loula-skirt-off-white-011.jpg?v=1791972339",
+      "vendor": "AUSCHALINK"
+    },
+    {
+      "name": "ROSALIA HIGH NECK BODYSUIT - BURGUNDY",
+      "slug": "rosalia-high-neck-bodysuit-burgundy",
+      "description": "Rich in texture and effortlessly refined, the Rosalia High Neck Bodysuit features a velvet finish in deep burgundy. A high neckline and long sleeves complement its fitted silhouette, creating a sleek foundation for tailored trousers, statement skirts or vegan leather shorts. High",
+      "categorySlug": "tops",
+      "price": 429,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_66__0000_IMG_6575_63218781-b726-4a75-bb0c-f372f5b682ec.jpg?v=1792574101",
+      "vendor": "BARDOT"
+    },
+    {
+      "name": "BLAINE REVERSE HALTER TOP - CHERRY/WHITE POLKA",
+      "slug": "blaine-reverse-halter-top-cherry-white-polka",
+      "description": "Product: Top Material: 95% Polyester &amp; 5% Spandex Color: Cherry/White Polka Model Wears Size: XS Aftercare: Please refer to the garments washing label",
+      "categorySlug": "tops",
+      "price": 329,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/BlaineReverseHalterTop-Cherry_whitePolka-CLF-02-02-2026-02_jpg.jpg?v=1770012410",
+      "vendor": "Runaway The Label"
+    },
+    {
+      "name": "NIVALI OFF SHOULDER TOP - CHERRY",
+      "slug": "nivali-off-shoulder-top-cherry",
+      "description": "Product: Top Material: 82% Nylon &amp; 18% Spandex Color: Cherry Model Wears Size: XS Aftercare: Please refer to the garments washing label",
+      "categorySlug": "tops",
+      "price": 349,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/NivaliOffShoulderTop-Cherry-CLF-02-02-26-01_jpg.jpg?v=1770020018",
+      "vendor": "Runaway The Label"
+    },
+    {
+      "name": "MABEL HIGH NECK CROPPED TOP - NATURAL",
+      "slug": "mabel-high-neck-cropped-top-natural",
+      "description": "A modern take on effortless linen dressing, the Mabel High Neck Cropped Top features a sophisticated high neckline and an open back design finished with an elegant self tie bow. Crafted from breathable linen, this versatile piece pairs perfectly with the Jessica Linen shorts for ",
+      "categorySlug": "tops",
+      "price": 429,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/maha-high-neck-cropped-top-natural-01.jpg?v=1781603335",
+      "vendor": "NTS"
+    },
+    {
+      "name": "JULIETTE LACE TOP - CHOCOLATE/BLACK",
+      "slug": "juliette-lace-top-chocolate-black",
+      "description": "The Juliette Lace Top pairs a softly draped chocolate satin finish with delicate black floral lace. A plunging neckline and slender straps create an elegant silhouette, perfect with the matching trousers or tailored separates. Deep V-neckline with sheer floral lace and scalloped ",
+      "categorySlug": "tops",
+      "price": 349,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/juliette-lace-detail-camisole-chocolate-black-01.jpg?v=1791812928",
+      "vendor": "AUSCHALINK"
+    },
+    {
+      "name": "ADRIANA ORGANZA SHIRT - BLACK",
+      "slug": "adriana-organza-shirt-black",
+      "description": "A refined take on classic shirting, the Adriana Organza Shirt is crafted from sheer black organza for a sophisticated, contemporary finish. Designed with a structured pointed collar, long sleeves and statement patch pockets, the sheer silhouette is balanced by opaque detailing th",
+      "categorySlug": "tops",
+      "price": 399,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_57__0000_2C5C8C2C-9C49-4CEE-8DF2-F5982A05DB6E.jpg?v=1791189724",
+      "vendor": "NTS"
+    },
+    {
+      "name": "ADRIANA ORGANZA TOP - BLACK",
+      "slug": "adriana-organza-top-black",
+      "description": "A statement organza top balancing sheer femininity with sculptural detailing. Designed with voluminous puff sleeves and an oversized pointed collar, the transparent finish creates an elevated, modern silhouette that pairs effortlessly with the matching Adriana Organza Skirt. Over",
+      "categorySlug": "tops",
+      "price": 399,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/adriana-organza-top-black-01.jpg?v=1790945416",
+      "vendor": "NTS"
+    },
+    {
+      "name": "SUZIE LINEN TOP - GREY",
+      "slug": "suzie-linen-top-grey",
+      "description": "A refined take on relaxed linen tailoring, the Suzie Linen Top is crafted from breathable textured linen in a soft grey hue. Designed with a structured mandarin neckline and traditional inspired frog closures, the sleeveless silhouette is finished with a long self tie belt to def",
+      "categorySlug": "tops",
+      "price": 319,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/suzie-linen-top-grey-01.jpg?v=1790689400",
+      "vendor": "NTS"
+    },
+    {
+      "name": "LULABELL LINEN SHIRT - POWDER WHITE/BLACK TRIM",
+      "slug": "lulabell-linen-shirt-powder-white-black-trim",
+      "description": "Crafted from a lightweight linen, the Lulabell Linen Shirt is designed with an effortlessly relaxed silhouette and statement balloon sleeves with elasticated cuffs. Finished in powder white with delicate black trim detailing along the collar and front placket, the style blends ti",
+      "categorySlug": "tops",
+      "price": 429,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_57__0003_Facetune_20-05-2026-15-26-52.jpg?v=1779277088",
+      "vendor": "NTS"
+    },
+    {
+      "name": "LOULA SATIN LACE TOP - OFF WHITE",
+      "slug": "loula-satin-lace-top-off-white",
+      "description": "The Loula Satin Lace Top is an effortlessly feminine statement piece, crafted from fluid satin with delicate lace detailing. Designed with a relaxed, softly draped silhouette, it features an elegant wide neckline and dramatic long sleeves finished with intricate lace-trimmed cuff",
+      "categorySlug": "tops",
+      "price": 399,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/loula-top-off-white-011.jpg?v=1791972485",
+      "vendor": "AUSCHALINK"
+    },
+    {
+      "name": "ADRIANA LINEN TOP - CHOCOLATE",
+      "slug": "adriana-linen-top-chocolate",
+      "description": "The Adriana Linen Top brings a feminine statement to classic linen dressing. Crafted in a rich chocolate hue, it features an oversized pointed collar, softly structured puff sleeves and a plunging V-neckline, creating a flattering balance of volume and definition. Neckline: Deep ",
+      "categorySlug": "tops",
+      "price": 519,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/adriana-linen-top-chocolate-022.jpg?v=1790850404",
+      "vendor": "CHIC LE FRIQUE"
+    },
+    {
+      "name": "KRIS LONGLINE SATIN TOP - BLACK",
+      "slug": "kris-longline-satin-top-black",
+      "description": "The Kris Longline Satin Top is designed with a sleek halter neckline that softly drapes across the front for an effortlessly elegant silhouette. The elongated asymmetric hem enhances its modern appeal, while the open back creates a striking finish. Perfect for styling with tailor",
+      "categorySlug": "tops",
+      "price": 379,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/kris-longline-satin-top-black-01.jpg?v=1786088278",
+      "vendor": "NTS"
+    },
+    {
+      "name": "ELLA BAG - BLACK/SMALL",
+      "slug": "ella-bag-black-small",
+      "description": "Product: Bag Color: Black",
+      "categorySlug": "bags",
+      "price": 324.5,
+      "compareAtPrice": 649,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_41__0008_IMG_4601.jpg?v=1715962807",
+      "vendor": "CLUTCH"
+    },
+    {
+      "name": "BELLA RAFFIA BAG - WHITE",
+      "slug": "bella-raffia-bag-white",
+      "description": "The Bella Bag in White is a celebration of understated luxury and ethical craftsmanship. This tote marries the natural texture of raffia with the smoothness of vegan leather, creating a stylish yet responsible accessory choice. Its circular handles add a touch of geometric sophis",
+      "categorySlug": "bags",
+      "price": 349.5,
+      "compareAtPrice": 699,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_41__0009_076A0501.jpg?v=1714172172",
+      "vendor": "CLUTCH"
+    },
+    {
+      "name": "BELLA RAFFIA BAG - BLACK",
+      "slug": "bella-raffia-bag-black",
+      "description": "The Bella Bag in Black is where ethical fashion meets sleek sophistication. Composed of finely woven raffia paired with high-quality vegan leather, this tote is a conscious choice for the fashion-forward individual. The black vegan leather handles provide a comfortable carry, whi",
+      "categorySlug": "bags",
+      "price": 349.5,
+      "compareAtPrice": 699,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_41__0006_076A1158.jpg?v=1714167121",
+      "vendor": "CLUTCH"
+    },
+    {
+      "name": "DUBAI PLAIN CLUTCH - BLACK",
+      "slug": "dubai-plain-clutch-black",
+      "description": "A must have for any wardrobe, this clutch is perfect for any outing. Product: Clutch Color: Black",
+      "categorySlug": "bags",
+      "price": 199.5,
+      "compareAtPrice": 399,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_41__0001_IMG_59872.jpg?v=1711188491",
+      "vendor": "CLUTCH"
+    },
+    {
+      "name": "LOCK BAG - BEIGE",
+      "slug": "lock-bag-beige",
+      "description": "Product: Bag Material: 100% Genuine Leather Color: Beige",
+      "categorySlug": "bags",
+      "price": 399.5,
+      "compareAtPrice": 799,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_42__0002_076A7850_clutch.jpg?v=1734700212",
+      "vendor": "CLUTCH"
+    },
+    {
+      "name": "LOCK BAG - TAN",
+      "slug": "lock-bag-tan",
+      "description": "Product: Bag Material: 100% Genuine Leather Color: Tan",
+      "categorySlug": "bags",
+      "price": 399.5,
+      "compareAtPrice": 799,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Untitled-1_42__0003_076A7847_clutch.jpg?v=1734700259",
+      "vendor": "CLUTCH"
+    },
+    {
+      "name": "GOLD PLATED ARTEMIS NECKLACE",
+      "slug": "gold-plated-artemis-necklace",
+      "description": "Product: Necklace Material: 18K Gold Plated Stainless Steel Color: Gold Care: Kindly check the aftercare instructions. Note: Water resistant and tarnish proof, but taking extra care will extend its shine",
+      "categorySlug": "jewelry",
+      "price": 320,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/artemis_necklace.jpg?v=1785836598",
+      "vendor": "LINAS"
+    },
+    {
+      "name": "BIANCA FRINGE MINI DRESS - IVORY",
+      "slug": "bianca-fringe-mini-dress-ivory",
+      "description": "The Bianca Fringe Mini Dress is an effortlessly elegant satin mini, designed with a fluid silhouette and statement flared sleeves. Finished with a detachable self tie macramé fringe belt layered over the dress, adding texture, movement and a distinctive resort-inspired touch. Boa",
+      "categorySlug": "jewelry",
+      "price": 689,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/bianca-fringe-mini-dress-ivory-01.jpg?v=1790680699",
+      "vendor": "AUSCHALINK"
+    },
+    {
+      "name": "CARLA FRINGED SCARF BELT - POLKA",
+      "slug": "carla-fringed-scarf-belt-polka",
+      "description": "A statement-making finishing touch, the Carla Fringed Scarf Belt brings movement and contrast to any look. Crafted from fluid viscose in a monochrome polkadot print, it wraps effortlessly around the waist and is finished with cascading black fringe for a playful yet elevated feel",
+      "categorySlug": "jewelry",
+      "price": 174,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/carla-fringed-scarf-belt-polka-01.jpg?v=1788153286",
+      "vendor": "NTS"
+    },
+    {
+      "name": "LUCKY BRACELET - SILVER",
+      "slug": "lucky-bracelet-silver",
+      "description": "Product: Bracelet Material: Stainless Steel Care: Kindly check the aftercare instructions Note: Water resistant and tarnish proof, but taking extra care will extend its shine",
+      "categorySlug": "jewelry",
+      "price": 199,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/LUCKYBRACELETSILVER.jpg?v=1785837140",
+      "vendor": "LINAS"
+    },
+    {
+      "name": "GOLD PLATED CHARM EARRINGS - GREY",
+      "slug": "gold-plated-charm-earrings-grey",
+      "description": "Product: Earrings Material: 18K Gold Plated Stainless Steel, Cubic Zirconia Color: Gold + Grey Care: Kindly check the aftercare instructions.",
+      "categorySlug": "jewelry",
+      "price": 175,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/Charm_Earrings_-_Grey.jpg?v=1785836302",
+      "vendor": "LINAS"
+    },
+    {
+      "name": "GOLD PLATED EDEN FLOWER EARRINGS",
+      "slug": "gold-plated-eden-flower-earrings",
+      "description": "Product: Earrings Material: 18K gold plated stainless steel Care: Kindly check the aftercare instructions. Note: Water resistant and tarnish proof but taking extra care will extend its shine.",
+      "categorySlug": "jewelry",
+      "price": 185,
+      "compareAtPrice": 0,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0002/8783/4131/files/GOLDPLATEDEDENFLOWEREARRINGS.jpg?v=1716273508",
+      "vendor": "LINAS"
+    },
+    {
+      "name": "Palm Cove Crochet Set",
+      "slug": "palm-cove-crochet-set",
+      "description": "Crochet beach set for golden-hour walks.",
+      "categorySlug": "beach-sets",
+      "price": 640,
+      "compareAtPrice": null,
+      "imageUrl": null,
+      "vendor": "The U"
+    },
+    {
+      "name": "Saffron Resort Wrap Set",
+      "slug": "saffron-resort-wrap-set",
+      "description": "Lightweight wrap set for poolside lounging.",
+      "categorySlug": "beach-sets",
+      "price": 710,
+      "compareAtPrice": null,
+      "imageUrl": null,
+      "vendor": "The U"
+    },
+    {
+      "name": "Azure Tie-Front Beach Set",
+      "slug": "azure-tie-front-beach-set",
+      "description": "Tie-front co-ord for resort days.",
+      "categorySlug": "beach-sets",
+      "price": 680,
+      "compareAtPrice": null,
+      "imageUrl": null,
+      "vendor": "The U"
+    },
+    {
+      "name": "Coral Shore Cover-Up Set",
+      "slug": "coral-shore-cover-up-set",
+      "description": "Breezy cover-up set with soft lining.",
+      "categorySlug": "beach-sets",
+      "price": 590,
+      "compareAtPrice": null,
+      "imageUrl": null,
+      "vendor": "The U"
+    },
+    {
+      "name": "Ganga Crystal Gown",
+      "slug": "ganga-crystal-gown",
+      "description": "A simple, fitted halter gown in blue tiger print, embellished with blue Swarovski crystals. A soft draped neckline, an open back and a floor-length line.",
+      "categorySlug": "dresses",
+      "price": 2800,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard33_382b53c6-7460-41b9-908e-982a82dbb42a.png?v=1792393436",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Aditi Crystal Fur Dress",
+      "slug": "aditi-crystal-fur-dress",
+      "description": "A one-shoulder mini dress in bronze crystal mesh that sparkles all over, softly ruched through the body with a single long sleeve and a full trim of real fur across the neckline. A cut-out at the waist opens into an asymmetric ruched skirt with a long draped sash that falls to th",
+      "categorySlug": "dresses",
+      "price": 3800,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard22_a5812585-33eb-49e6-821f-6c4b142f6f70.png?v=1792392153",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Maya Knot Maxi Dress",
+      "slug": "maya-knot-maxi-dress",
+      "description": "A long-sleeve maxi dress in a bold animal print mixed with bursts of green, turquoise, purple and red. A deep V neckline and a draped knot at the waist shape the body, with soft fabric that falls into a long, fluid skirt.",
+      "categorySlug": "dresses",
+      "price": 2000,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard1_e98398cd-a335-42fe-9f6a-a13dbed21648.png?v=1792391808",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Manasa Corset Gown",
+      "slug": "manasa-corset-gown",
+      "description": "A high-neck halter dress in a sheer snake-print fabric scattered with rhinestones, shaped by a corset at the top. It's a mini dress on the inside, open at the front, with a long flowing train at the back.",
+      "categorySlug": "dresses",
+      "price": 2800,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard23_affbf7b8-eff8-46db-ab13-50ac3928eaea.png?v=1792391737",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Devi Crystal Hood Mini Dress",
+      "slug": "devi-crystal-hood-mini-dress",
+      "description": "A fitted mini dress in leopard-print silk, embellished all over with crystals that sparkle with every move. A draped hood falls into a deep plunging cowl neckline, with a sleeveless, body-skimming silhouette.",
+      "categorySlug": "dresses",
+      "price": 2800,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard28_162ede9c-f1ab-4862-8b48-2c7b2243cb14.png?v=1792391578",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Uma Corset Mini Dress",
+      "slug": "uma-corset-mini-dress",
+      "description": "A leopard-print mini dress built on a corset, with a sweetheart neckline and a sheer mesh waist that shows the boning lines. Soft draping falls from one shoulder and gathers across the hips into a ruched mini skirt. Made to your measurements.",
+      "categorySlug": "dresses",
+      "price": 3000,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard16_25b831db-74d7-4854-b242-9b8da8c44155.png?v=1792391457",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Bhumi Fur Jumpsuit",
+      "slug": "bhumi-fur-jumpsuit",
+      "description": "A long-sleeve jumpsuit in chocolate-brown fabric with a soft shimmer, cut close to the body with strong shoulders and stirrup legs. A deep plunging neckline is framed by a full, voluminous fur collar in natural brown tones.",
+      "categorySlug": "dresses",
+      "price": 3800,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard11_3854109d-a6cd-4162-bf16-06d1ac57fc69.png?v=1792391382",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Sita Feather Mini Dress",
+      "slug": "sita-feather-mini-dress",
+      "description": "A halter mini dress in shimmering gold tiger-print fabric with a sculpted corset waist, finished at the hem with a single band of black feathers, applied by hand.",
+      "categorySlug": "dresses",
+      "price": 3200,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard5_43211414-9a86-4577-a27f-8bc3d31484ef.png?v=1792391285",
+      "vendor": "NITKA"
+    },
+    {
+      "name": "Lakshmi Gown",
+      "slug": "lakshmi-gown",
+      "description": "A halter gown in shimmering gold tiger-print fabric, shaped by a sculpted corset at the waist. A high front slit is framed by a full cascade of black feathers that runs down the leg and around the train. Every feather is applied by hand for a dramatic, luxurious finish.",
+      "categorySlug": "dresses",
+      "price": 5900,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard4_3cdac2d9-b4a3-4794-ad5b-71e1e594f8d0.png?v=1792391179",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Chandi Leather & Fur Mini Dress",
+      "slug": "chandi-leather-fur-mini-dress",
+      "description": "A sleeveless black leather mini dress with a clean, fitted line, wrapped at the hips and hem in two full bands of genuine real fur. The fur is thick, soft and naturally layered in shades of smoky grey and silver, giving the dress volume, movement and a rich, luxurious feel agains",
+      "categorySlug": "dresses",
+      "price": 4200,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard18_8e9693f7-0f51-43c7-a4bb-b044db8f5d9b.png?v=1792391106",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Tara Corset Mini Dress",
+      "slug": "tara-corset-mini-dress",
+      "description": "A strapless mini dress with a built-in corset, hand-embellished all over with shimmering sequin work. Made to your measurements for a perfect, sculpted fit.",
+      "categorySlug": "dresses",
+      "price": 2900,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard_43_a450e598-4819-4fea-b4b7-60b02489ed81.png?v=1792393553",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Velora - Black",
+      "slug": "velora-black",
+      "description": "Velora - Black — curated sample inspired by House of Nitka.",
+      "categorySlug": "dresses",
+      "price": 3600,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard4_8eb103c1-0700-4f86-be49-5f1a9ac19d27.png?v=1787910756",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Legacy - Black",
+      "slug": "legacy-black",
+      "description": "Legacy - Black — curated sample inspired by House of Nitka.",
+      "categorySlug": "dresses",
+      "price": 2800,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard10_ad8ebd87-590c-40dd-b4a6-d40b24764c47.png?v=1787909364",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Desired - Navy Blue",
+      "slug": "desired-navy-blue",
+      "description": "Desired - Navy Blue — curated sample inspired by House of Nitka.",
+      "categorySlug": "dresses",
+      "price": 3500,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard1_4a914e25-514f-4090-97d5-173b2822de9b.png?v=1787909288",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Destiny - Navy Blue",
+      "slug": "destiny-navy-blue",
+      "description": "Destiny - Navy Blue — curated sample inspired by House of Nitka.",
+      "categorySlug": "dresses",
+      "price": 3800,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard6_df6b686f-33d2-4733-8568-d005462f7a57.png?v=1787909194",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Seraphine - Navy Blue",
+      "slug": "seraphine-navy-blue",
+      "description": "Seraphine - Navy Blue — curated sample inspired by House of Nitka.",
+      "categorySlug": "dresses",
+      "price": 2900,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard14_1d3fee77-9664-4b60-b537-dfd59dee0539.png?v=1787909022",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "The Jaya Set",
+      "slug": "the-jaya-set",
+      "description": "The Jaya Crystal Tiger Corset and the Jaya Feather Midi Skirt together, as one complete look.",
+      "categorySlug": "sets",
+      "price": 3600,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard37_aa07398c-0759-49fb-b788-6beec35f87c9.png?v=1792394140",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "The Asha Set",
+      "slug": "the-asha-set",
+      "description": "The Asha Tiger Corset and the Asha Feather Mini Skirt together, as one complete look.",
+      "categorySlug": "sets",
+      "price": 3400,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard34.png?v=1792394073",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "The Usha Set",
+      "slug": "the-usha-set",
+      "description": "The Usha Crystal Fur Corset Top and the Usha Crystal Drape Skirt together, as one complete look.",
+      "categorySlug": "sets",
+      "price": 4300,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard21_0ffb3edd-7d6d-4c02-aed5-f238df82713f.png?v=1792392086",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "The Nila Denim Set",
+      "slug": "the-nila-denim-set",
+      "description": "The Nila Denim Peplum Jacket and the Nila Denim Ruffle Shorts together, as one complete look.",
+      "categorySlug": "sets",
+      "price": 4200,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard15_ec97aa96-b4df-4ae3-aa10-cfb92e458a96.png?v=1792392003",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "The Radha Set",
+      "slug": "the-radha-set",
+      "description": "The Radha Crystal Corset and the Radha Crystal Mini Skirt together, as one complete look.",
+      "categorySlug": "sets",
+      "price": 2700,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard10_af1de433-10ab-4c5d-b0b9-fecff4443534.png?v=1792391917",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "The Kamala Set",
+      "slug": "the-kamala-set",
+      "description": "The Kamala Crystal Corset and the Kamala Low-Rise Maxi Skirt together, as one complete look.",
+      "categorySlug": "sets",
+      "price": 2900,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard8_ecec43e9-2fab-469c-a54c-9f0befaca09c.png?v=1792391661",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "The Ambika Set",
+      "slug": "the-ambika-set",
+      "description": "The Ambika Leather Crop Top and the Ambika Lace-Up Mini Skirt together, as one complete look.",
+      "categorySlug": "sets",
+      "price": 2700,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard25_23431342-5ac8-476b-8edf-2a17966db26b.png?v=1792391519",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "The Shakti Set",
+      "slug": "the-shakti-set",
+      "description": "The Shakti Leather Corset and the Parvati Leopard Maxi Skirt together, as one complete look.",
+      "categorySlug": "sets",
+      "price": 3400,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard19_c3d28354-8a4a-46ba-b9a4-ffb915bf00c4.png?v=1792391027",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "The Durga Set",
+      "slug": "the-durga-set",
+      "description": "A sleeveless black leather gilet with a lace-up front and a high collar. Fitted through the body, it brings a fierce edge to the Durga skirt or any evening look. A shiny tiger-print satin maxi skirt with layered ruffles at the hip and a high-low cut that opens at the front and fl",
+      "categorySlug": "sets",
+      "price": 3950,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard14_74b7ea46-5ae5-4fbb-80b3-76e8f5a3601e.png?v=1792390661",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Siena - Black",
+      "slug": "siena-black",
+      "description": "Siena - Black — curated sample inspired by House of Nitka.",
+      "categorySlug": "sets",
+      "price": 2100,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard1_7d17cca9-3830-48b8-aa0d-dfe467944030.png?v=1787910724",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Halo - Black",
+      "slug": "halo-black",
+      "description": "Halo - Black — curated sample inspired by House of Nitka.",
+      "categorySlug": "sets",
+      "price": 2800,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard5_8806f4fc-0c31-4d95-9129-2ef371fbc0af.png?v=1787909420",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Whisper - White Feather-Trim Embellished Two-Piece Set",
+      "slug": "whisper-white-feather-trim-embellished-two-piece-set",
+      "description": "Whisper in White is made for elevated evenings, bringing together dramatic styling, a sculpted fit and intricate detailing. Two-piece set: semi-sheer crop top with a crew neckline and short sleeves, finished with a feather-trimmed hem. The stretch fit follows the body and is desi",
+      "categorySlug": "sets",
+      "price": 3800,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard1_fafa5998-01b3-49a0-9579-a9885a9ea101.png?v=1785765995",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Rati Fringe Bodysuit",
+      "slug": "rati-fringe-bodysuit",
+      "description": "A long-sleeve bodysuit in multicolour metallic fabric with a sculpted corset at the waist and a deep plunging V neckline. Long fringe straps fall from the hips all the way around, moving with every step. Super sensual, and perfect for a beach party.",
+      "categorySlug": "jewelry",
+      "price": 3100,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard26_47854998-e1bc-45a3-8711-688b94220f04.png?v=1792391857",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Muse - Navy Blue",
+      "slug": "muse-navy-blue",
+      "description": "Muse - Navy Blue — curated sample inspired by House of Nitka.",
+      "categorySlug": "dresses",
+      "price": 2400,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard17_cadf6091-7045-4086-9315-ea27969470dd.png?v=1787908954",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Hecate - Purple Embellished Hooded Ruched Maxi Gown",
+      "slug": "hecate-purple-embellished-hooded-ruched-maxi-gown",
+      "description": "Designed to command attention after dark, Hecate in Purple pairs a striking shape with refined embellishment. The floor-length silhouette features an attached hood and lace-trimmed cowl neckline. Ruched, gathered detailing runs vertically down the center front for a body-sculptin",
+      "categorySlug": "dresses",
+      "price": 3900,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard3_9f95ec71-ec92-47cb-b961-a83f68a202d5.png?v=1786353297",
+      "vendor": "House of Nitka"
+    },
+    {
+      "name": "Hecate - Red Embellished Hooded Ruched Maxi Gown",
+      "slug": "hecate-red-embellished-hooded-ruched-maxi-gown",
+      "description": "Hecate in Red brings a sculptural edge to occasion dressing, balancing a confident silhouette with intricate surface detail. The floor-length silhouette features an attached hood and lace-trimmed cowl neckline. Ruched, gathered detailing runs vertically down the center front for ",
+      "categorySlug": "dresses",
+      "price": 3900,
+      "compareAtPrice": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0985/6591/4805/files/Artboard2_26e0de5b-46f0-475f-934b-1e946b48a621.png?v=1786353263",
+      "vendor": "House of Nitka"
+    }
+  ],
+  "collectionProducts": {
+    "new-arrivals": [
+      "sorrento-one-piece-black",
+      "tahiti-bottom-black-polka",
+      "rymona-bandeau-bikini-top-rust",
+      "blakely-tie-bottoms-rust",
+      "lara-halter-one-piece-black-spot",
+      "tahiti-top-coco",
+      "natina-top-pink-romance",
+      "milani-bikini-top-ice-blue",
+      "gold-plated-beach-necklace",
+      "lila-mesh-cover-up-set",
+      "sofia-beach-to-party-set",
+      "nadia-crochet-beach-tote",
+      "marlowe-pu-wide-leg-pants-black",
+      "juliette-pants-chocolate-black",
+      "orsa-pants-sky-blue",
+      "suzie-linen-pants-grey",
+      "suzie-pants-beige-jacquard",
+      "suzie-pants-green-jacquard",
+      "carla-satin-pants-black",
+      "nia-vegan-leather-pants-black"
+    ],
+    "best-sellers": [
+      "sorrento-one-piece-black",
+      "milani-bikini-top-ice-blue",
+      "orsa-pants-sky-blue",
+      "kris-lace-pants-black",
+      "emmarta-cape-top-white",
+      "florentina-maxi-skirt-black",
+      "nivali-off-shoulder-top-cherry",
+      "loula-satin-lace-top-off-white",
+      "lock-bag-beige",
+      "gold-plated-eden-flower-earrings",
+      "maya-knot-maxi-dress",
+      "chandi-leather-fur-mini-dress",
+      "the-jaya-set",
+      "the-shakti-set",
+      "hecate-purple-embellished-hooded-ruched-maxi-gown"
+    ],
+    "siren-collection": [
+      "sorrento-one-piece-black",
+      "blakely-tie-bottoms-rust",
+      "natina-top-pink-romance",
+      "lila-mesh-cover-up-set",
+      "marlowe-pu-wide-leg-pants-black"
+    ],
+    "durga-collection": [
+      "the-radha-set",
+      "the-kamala-set",
+      "the-ambika-set",
+      "the-shakti-set",
+      "the-durga-set"
+    ],
+    "beach-resortwear": [
+      "sorrento-one-piece-black",
+      "tahiti-bottom-black-polka",
+      "rymona-bandeau-bikini-top-rust",
+      "blakely-tie-bottoms-rust",
+      "lara-halter-one-piece-black-spot",
+      "tahiti-top-coco",
+      "natina-top-pink-romance",
+      "milani-bikini-top-ice-blue",
+      "gold-plated-beach-necklace",
+      "lila-mesh-cover-up-set",
+      "sofia-beach-to-party-set",
+      "nadia-crochet-beach-tote",
+      "palm-cove-crochet-set",
+      "saffron-resort-wrap-set",
+      "azure-tie-front-beach-set",
+      "coral-shore-cover-up-set"
+    ],
+    "luxe-feathers": [
+      "sita-feather-mini-dress",
+      "whisper-white-feather-trim-embellished-two-piece-set",
+      "lila-mesh-cover-up-set",
+      "marlowe-pu-wide-leg-pants-black"
+    ],
+    "summer-sale": [
+      "lara-halter-one-piece-black-spot",
+      "ella-bag-black-small",
+      "bella-raffia-bag-white",
+      "bella-raffia-bag-black",
+      "dubai-plain-clutch-black",
+      "lock-bag-beige",
+      "lock-bag-tan"
+    ],
+    "maxi-gowns": [
+      "florentina-maxi-skirt-black",
+      "ganga-crystal-gown",
+      "maya-knot-maxi-dress",
+      "manasa-corset-gown",
+      "lakshmi-gown",
+      "hecate-purple-embellished-hooded-ruched-maxi-gown",
+      "hecate-red-embellished-hooded-ruched-maxi-gown"
+    ],
+    "mini-dresses": [
+      "devi-crystal-hood-mini-dress",
+      "uma-corset-mini-dress",
+      "sita-feather-mini-dress",
+      "chandi-leather-fur-mini-dress",
+      "tara-corset-mini-dress"
+    ],
+    "the-u-edit": [
+      "lila-mesh-cover-up-set",
+      "sofia-beach-to-party-set",
+      "nadia-crochet-beach-tote",
+      "palm-cove-crochet-set",
+      "saffron-resort-wrap-set",
+      "azure-tie-front-beach-set",
+      "coral-shore-cover-up-set"
+    ]
+  },
+  "users": [
+    {
+      "email": "admin@example.com",
+      "firstName": "Store",
+      "lastName": "Admin",
+      "role": "ADMIN"
+    },
+    {
+      "email": "aya.hassan@example.com",
+      "firstName": "Aya",
+      "lastName": "Hassan",
+      "role": "CUSTOMER"
+    },
+    {
+      "email": "maya.okonkwo@example.com",
+      "firstName": "Maya",
+      "lastName": "Okonkwo",
+      "role": "CUSTOMER"
+    },
+    {
+      "email": "lina.farah@example.com",
+      "firstName": "Lina",
+      "lastName": "Farah",
+      "role": "CUSTOMER"
+    },
+    {
+      "email": "sofia.reed@example.com",
+      "firstName": "Sofia",
+      "lastName": "Reed",
+      "role": "CUSTOMER"
+    }
+  ],
+  "reviewBodies": [
+    {
+      "rating": 5,
+      "title": "Absolute showstopper",
+      "body": "The fit and fabric feel luxe. Got so many compliments."
+    },
+    {
+      "rating": 5,
+      "title": "Worth every dirham",
+      "body": "Quality is excellent and shipping was quick."
+    },
+    {
+      "rating": 4,
+      "title": "Beautiful piece",
+      "body": "True to size. Color is even richer in person."
+    },
+    {
+      "rating": 4,
+      "title": "Holiday favorite",
+      "body": "Perfect for dinner by the beach. Will buy again."
+    },
+    {
+      "rating": 5,
+      "title": "Obsessed",
+      "body": "Cuts are flattering and details feel couture."
+    },
+    {
+      "rating": 3,
+      "title": "Pretty but delicate",
+      "body": "Love the look — just handle with care when washing."
+    },
+    {
+      "rating": 5,
+      "title": "Event ready",
+      "body": "Wore this to a wedding and felt incredible."
+    },
+    {
+      "rating": 4,
+      "title": "Great everyday luxury",
+      "body": "Elevates a simple look instantly."
+    },
+    {
+      "rating": 5,
+      "title": "Soft and chic",
+      "body": "Fabric drapes beautifully. Highly recommend."
+    },
+    {
+      "rating": 4,
+      "title": "Stunning online and IRL",
+      "body": "Photos do not do it justice."
+    }
+  ]
+}

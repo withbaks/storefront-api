@@ -1,0 +1,33 @@
+# Production-oriented compose overlay (use with docker-compose.yml).
+# Example:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+#
+# Expects a real `.env` with strong secrets, Resend, and Stripe keys.
+# Do not publish Postgres/Redis/MinIO to the public internet in real deployments —
+# strip host ports from the base compose or run them on a private network only.
+
+services:
+  migrate:
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+
+  api:
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      SWAGGER_ENABLED: 'false'
+      TRUST_PROXY: 'true'
+      EMAIL_PROVIDER: resend
+      S3_PRIVATE_READS: 'true'
+    restart: unless-stopped
+
+  worker:
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      EMAIL_PROVIDER: resend
+    restart: unless-stopped
